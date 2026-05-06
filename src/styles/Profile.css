@@ -1,0 +1,73 @@
+/* Center container */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 40px;
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.profile-card {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Title */
+.profile-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+/* Welcome text */
+.profile-welcome {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* Email */
+.profile-email {
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* Info box */
+.profile-info {
+  background-color: #f9fafb;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: left;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+}
+
+.profile-info p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Logout button */
+.logout-button {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #dc2626;
+}
